@@ -3,13 +3,19 @@ import LeftContent from "./LeftContent";
 import RightContent from "./RightContent";
 import './Page1Content.css'
 
-const Page1Content = () => {
+const Page1Content = (props) => {
+
+
   return (
     <>
       <div className="pc">
         
         <LeftContent />
-        <RightContent />
+
+       
+        <RightContent users={props.users}/>
+        
+       
       </div>
     </>
   );
